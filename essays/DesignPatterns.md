@@ -64,11 +64,9 @@ The Observer pattern means that when something changes, everything watching it u
 
 Clicking a card calls toggle, which changes what is selected. I never tell the card to change its color. React notices the change and re-renders the card, and because active is now true, it gets a blue border and a brighter background. If it gets clicked again, it goes back to normal by itself. The card just watches its data and updates when that data changes.
 
-<div class="rounded float-start pe-4 pb-2" style="width:350px;"> 
+<div class="mb-3" style="width:350px;"> 
   <img class="rounded img-fluid" src="../img/image_2026-12-10_230314916.png" width="350" alt="An example of card">
 </div>
-
-<br>
 
 ## Takeaway
 
