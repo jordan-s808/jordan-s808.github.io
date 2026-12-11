@@ -68,6 +68,8 @@ Clicking a card calls toggle, which changes what is selected. I never tell the c
   <img class="rounded img-fluid" src="../img/image_2026-12-10_230314916.png" width="350" alt="An example of card">
 </div>
 
+<br>
+
 ## Takeaway
 
 Design patterns are reusable ideas for solving common coding problems. In my final project, I used the Composite pattern to build each event card from smaller parts and then build my page from those cards, the Strategy pattern to give my New post button its job by passing in a function, and the Observer pattern to make my selectable cards update themselves when they are clicked. Learning their names didn't change my code, but it helped me understand why my code works.
